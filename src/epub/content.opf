@@ -38,33 +38,33 @@
 		<meta property="file-as" refines="#fulltitle">Charlotte Temple: A Tale of Truth</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">British--New York (State)--New York--Fiction</dc:subject>
-		<dc:subject id="subject-2">Illegitimate children--Fiction</dc:subject>
-		<dc:subject id="subject-3">Runaway teenagers--Fiction</dc:subject>
-		<dc:subject id="subject-4">Teenage pregnancy--Fiction</dc:subject>
-		<dc:subject id="subject-5">Teenage girls--Fiction</dc:subject>
-		<dc:subject id="subject-6">Elopement--Fiction</dc:subject>
-		<dc:subject id="subject-7">Seduction--Fiction</dc:subject>
-		<dc:subject id="subject-8">Betrayal--Fiction</dc:subject>
-		<dc:subject id="subject-9">Soldiers--Fiction</dc:subject>
-		<dc:subject id="subject-10">New York (N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2009117622</meta>
+		<dc:subject id="subject-2">Illegitimate children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104232</meta>
+		<dc:subject id="subject-3">Runaway teenagers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008110463</meta>
+		<dc:subject id="subject-4">Teenage pregnancy--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008112704</meta>
+		<dc:subject id="subject-5">Teenage girls--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008112612</meta>
+		<dc:subject id="subject-6">Elopement--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008119358</meta>
+		<dc:subject id="subject-7">Seduction--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008111212</meta>
+		<dc:subject id="subject-8">Betrayal--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2007101961</meta>
+		<dc:subject id="subject-9">Soldiers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008111377</meta>
+		<dc:subject id="subject-10">New York (N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008108377</meta>
 		<meta property="schema:genre">Fiction</meta>
